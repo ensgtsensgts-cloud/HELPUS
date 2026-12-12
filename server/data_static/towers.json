@@ -1,0 +1,114 @@
+{
+  "_note": "Positions de DÉMONSTRATION choisies sur des crêtes boisées de la wilaya de Tlemcen. À remplacer par les coordonnées officielles des postes de vigie de la Conservation des Forêts.",
+  "gateway": {
+    "id": "PC-TLEMCEN",
+    "name_fr": "Centre de commandement (passerelle LoRa)",
+    "name_ar": "مركز القيادة (بوابة LoRa)",
+    "lat": 34.8828,
+    "lon": -1.3167,
+    "alt_m": 816,
+    "antenna_dbi": 8
+  },
+  "towers": [
+    {
+      "id": "T-HAFIR",
+      "name_fr": "Tour de guet de Hafir",
+      "name_ar": "برج مراقبة حفير",
+      "lat": 34.795,
+      "lon": -1.415,
+      "alt_m": 1250,
+      "antenna_dbi": 6,
+      "sensors": [
+        "camera_ia",
+        "thermique",
+        "fumee"
+      ],
+      "solar": true
+    },
+    {
+      "id": "T-TERNY",
+      "name_fr": "Tour de guet de Terny (relais)",
+      "name_ar": "برج مراقبة تيرني (مُرحِّل)",
+      "lat": 34.752,
+      "lon": -1.372,
+      "alt_m": 1250,
+      "antenna_dbi": 6,
+      "sensors": [
+        "camera_ia",
+        "fumee"
+      ],
+      "solar": true
+    },
+    {
+      "id": "T-ZARIFET",
+      "name_fr": "Tour de guet de Zarifet",
+      "name_ar": "برج مراقبة زريفت",
+      "lat": 34.845,
+      "lon": -1.355,
+      "alt_m": 1100,
+      "antenna_dbi": 6,
+      "sensors": [
+        "camera_ia",
+        "fumee"
+      ],
+      "solar": true
+    },
+    {
+      "id": "T-AINFEZZA",
+      "name_fr": "Tour de guet d'Aïn Fezza",
+      "name_ar": "برج مراقبة عين فزة",
+      "lat": 34.875,
+      "lon": -1.235,
+      "alt_m": 980,
+      "antenna_dbi": 6,
+      "sensors": [
+        "camera_ia",
+        "thermique"
+      ],
+      "solar": true
+    },
+    {
+      "id": "T-BENISNOUS",
+      "name_fr": "Tour de guet de Beni Snous",
+      "name_ar": "برج مراقبة بني سنوس",
+      "lat": 34.655,
+      "lon": -1.56,
+      "alt_m": 1300,
+      "antenna_dbi": 6,
+      "sensors": [
+        "camera_ia",
+        "fumee"
+      ],
+      "solar": true
+    },
+    {
+      "id": "T-SEBDOU",
+      "name_fr": "Tour de guet de Sebdou",
+      "name_ar": "برج مراقبة سبدو",
+      "lat": 34.64,
+      "lon": -1.33,
+      "alt_m": 1150,
+      "antenna_dbi": 6,
+      "sensors": [
+        "thermique",
+        "fumee"
+      ],
+      "solar": true
+    },
+    {
+      "id": "T-FELLAOUCENE",
+      "name_fr": "Tour de guet du Djebel Fellaoucene",
+      "name_ar": "برج مراقبة جبل فلاوسن",
+      "lat": 35.04,
+      "lon": -1.61,
+      "alt_m": 1100,
+      "antenna_dbi": 6,
+      "sensors": [
+        "camera_ia",
+        "thermique",
+        "fumee"
+      ],
+      "solar": true
+    }
+  ]
+}
