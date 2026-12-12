@@ -1,0 +1,40 @@
+{
+  "n": 66,
+  "thresholds_acres": [
+    2601.0,
+    11642.66666666666
+  ],
+  "thresholds_ha": [
+    1053,
+    4712
+  ],
+  "cv_accuracy": 0.312,
+  "cv_accuracy_std": 0.109,
+  "cv_precision_macro": 0.307,
+  "cv_precision_macro_std": 0.137,
+  "cv_folds": 50,
+  "cv_scheme": "RepeatedStratifiedKFold 5 plis x 10 répétitions",
+  "baseline_accuracy": 0.303,
+  "baseline_accuracy_std": 0.009,
+  "cv_r2_log_area": -0.248,
+  "skill_over_baseline": 0.009,
+  "importance": {
+    "AirTemp_C": 0.192,
+    "Humidity_pct": 0.319,
+    "WindSpeed_ms": 0.156,
+    "Rain_30d_before_mm": 0.142,
+    "Month": 0.19
+  },
+  "class_counts": {
+    "Petit": 22,
+    "Moyen": 22,
+    "Grand": 22
+  },
+  "dnbr_severity_counts": {
+    "Modéré-bas": 11,
+    "Faible": 6,
+    "Modéré-haut": 5,
+    "Non brûlé": 1,
+    "Élevé": 0
+  }
+}
