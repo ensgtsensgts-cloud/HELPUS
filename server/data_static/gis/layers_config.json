@@ -1,0 +1,465 @@
+{
+ "project": "Help Us",
+ "wilayas": [
+  "Béjaïa",
+  "Tizi Ouzou",
+  "Jijel",
+  "Bordj Bou Arreridj"
+ ],
+ "bbox": [
+  3.75,
+  35.75,
+  6.45,
+  36.95
+ ],
+ "crs": "EPSG:4326",
+ "wilayas_source": [
+  "Bejaia",
+  "Tizi Ouzou",
+  "Jijel",
+  "Bordj Bou Arreridj"
+ ],
+ "themes": {
+  "intervention": "Intervention",
+  "prevention": "Prévention et risques",
+  "eau": "Eau et réseaux",
+  "climat": "Climat et LoRa"
+ },
+ "themes_ar": {
+  "intervention": "التدخل",
+  "prevention": "الوقاية والمخاطر",
+  "eau": "المياه والشبكات",
+  "climat": "المناخ و LoRa"
+ },
+ "skipped": {
+  "OSM_Extra_4Wilayas/forets_vegetation_4wilayas.geojson": "mêmes 6085 polygones que forets_combustibilite, sans le score : non dupliqué",
+  "OSM_Kabylie_4Wilayas/digues_4wilayas.geojson": "fichier vide (0 entité)"
+ },
+ "layers": [
+  {
+   "id": "himaya",
+   "source": "OSM_Positions_4Wilayas/himaya_madaniya_4wilayas.geojson",
+   "theme": "intervention",
+   "actor": "Protection Civile",
+   "color": "#e11d48",
+   "roles": [
+    "protection_civile"
+   ],
+   "title_fr": "Unités de la Protection Civile",
+   "title_ar": "وحدات الحماية المدنية",
+   "count": 73,
+   "geometry": [
+    "Point"
+   ],
+   "dropped": 0,
+   "config_id": "himaya"
+  },
+  {
+   "id": "ghabat",
+   "source": "OSM_Positions_4Wilayas/idarat_ghabat_4wilayas.geojson",
+   "theme": "intervention",
+   "actor": "Conservation des Forêts",
+   "color": "#15803d",
+   "roles": [
+    "forets"
+   ],
+   "title_fr": "Conservations et maisons forestières",
+   "title_ar": "إدارات ومراكز الغابات",
+   "count": 11,
+   "geometry": [
+    "Point"
+   ],
+   "dropped": 37,
+   "config_id": "ghabat"
+  },
+  {
+   "id": "gendarmerie",
+   "source": "OSM_Extra_4Wilayas/gendarmerie_securite_4wilayas.geojson",
+   "theme": "intervention",
+   "actor": "Gendarmerie Nationale",
+   "color": "#1d4ed8",
+   "roles": [
+    "gendarmerie"
+   ],
+   "title_fr": "Gendarmerie et sécurité",
+   "title_ar": "الدرك الوطني والأمن",
+   "count": 331,
+   "geometry": [
+    "Point"
+   ],
+   "dropped": 1,
+   "config_id": "gendarmerie"
+  },
+  {
+   "id": "cra_sante",
+   "source": "OSM_Extra_4Wilayas/sante_croissant_rouge_4wilayas.geojson",
+   "theme": "intervention",
+   "actor": "Croissant-Rouge Algérien",
+   "color": "#dc2626",
+   "roles": [
+    "croissant_rouge"
+   ],
+   "title_fr": "Santé et Croissant-Rouge",
+   "title_ar": "الصحة والهلال الأحمر",
+   "count": 893,
+   "geometry": [
+    "Point"
+   ],
+   "dropped": 1,
+   "config_id": "cra_sante"
+  },
+  {
+   "id": "apc",
+   "source": "OSM_Positions_4Wilayas/centres_communaux_apc_4wilayas.geojson",
+   "theme": "intervention",
+   "actor": "Communes (APC)",
+   "color": "#a16207",
+   "roles": [
+    "forets",
+    "croissant_rouge"
+   ],
+   "title_fr": "Sièges communaux (APC)",
+   "title_ar": "مقرات البلديات",
+   "count": 253,
+   "geometry": [
+    "Point"
+   ],
+   "dropped": 7
+  },
+  {
+   "id": "routes_nationales",
+   "source": "OSM_Positions_4Wilayas/routes_nationales_4wilayas.geojson",
+   "theme": "intervention",
+   "actor": "Réseau routier",
+   "color": "#f59e0b",
+   "roles": [
+    "protection_civile",
+    "gendarmerie",
+    "croissant_rouge"
+   ],
+   "title_fr": "Routes nationales et axes principaux",
+   "title_ar": "الطرق الوطنية",
+   "count": 4052,
+   "geometry": [
+    "LineString"
+   ],
+   "dropped": 0
+  },
+  {
+   "id": "routes_pistes",
+   "source": "OSM_Kabylie_4Wilayas/routes_et_pistes_4wilayas.geojson",
+   "theme": "intervention",
+   "actor": "Réseau routier",
+   "color": "#fbbf24",
+   "roles": [
+    "forets",
+    "gendarmerie",
+    "protection_civile"
+   ],
+   "title_fr": "Routes et pistes forestières",
+   "title_ar": "الطرق والمسالك الغابية",
+   "count": 35298,
+   "geometry": [
+    "LineString"
+   ],
+   "dropped": 0
+  },
+  {
+   "id": "forets_risk",
+   "source": "OSM_Extra_4Wilayas/forets_combustibilite_4wilayas.geojson",
+   "theme": "prevention",
+   "actor": "Prévention",
+   "color": "#ea580c",
+   "roles": [
+    "forets",
+    "protection_civile"
+   ],
+   "title_fr": "Massifs forestiers : inflammabilité",
+   "title_ar": "الغابات: قابلية الاشتعال",
+   "count": 6085,
+   "geometry": [
+    "MultiPolygon",
+    "Polygon"
+   ],
+   "dropped": 0,
+   "config_id": "forets_risk"
+  },
+  {
+   "id": "enjeux",
+   "source": "OSM_Extra_4Wilayas/enjeux_sensibles_4wilayas.geojson",
+   "theme": "prevention",
+   "actor": "Évacuation",
+   "color": "#ca8a04",
+   "roles": [
+    "croissant_rouge",
+    "protection_civile"
+   ],
+   "title_fr": "Enjeux sensibles (écoles, industries…)",
+   "title_ar": "المنشآت الحساسة",
+   "count": 4307,
+   "geometry": [
+    "Point"
+   ],
+   "dropped": 0,
+   "config_id": "enjeux"
+  },
+  {
+   "id": "agglomerations",
+   "source": "OSM_Extra_4Wilayas/agglomerations_points_4wilayas.geojson",
+   "theme": "prevention",
+   "actor": "Population",
+   "color": "#f472b6",
+   "roles": [
+    "croissant_rouge",
+    "gendarmerie"
+   ],
+   "title_fr": "Agglomérations (population)",
+   "title_ar": "التجمعات السكانية",
+   "count": 7080,
+   "geometry": [
+    "Point"
+   ],
+   "dropped": 0
+  },
+  {
+   "id": "camping",
+   "source": "OSM_Extra_4Wilayas/zones_camping_loisirs_4wilayas.geojson",
+   "theme": "prevention",
+   "actor": "Activité humaine",
+   "color": "#84cc16",
+   "roles": [
+    "forets",
+    "gendarmerie"
+   ],
+   "title_fr": "Camping, pique-nique et loisirs",
+   "title_ar": "التخييم والترفيه",
+   "count": 286,
+   "geometry": [
+    "Point"
+   ],
+   "dropped": 0
+  },
+  {
+   "id": "decharges",
+   "source": "OSM_Extra_4Wilayas/points_risque_decharges_4wilayas.geojson",
+   "theme": "prevention",
+   "actor": "Activité humaine",
+   "color": "#78716c",
+   "roles": [
+    "forets",
+    "gendarmerie"
+   ],
+   "title_fr": "Décharges et carrières",
+   "title_ar": "المفارغ والمحاجر",
+   "count": 197,
+   "geometry": [
+    "Point"
+   ],
+   "dropped": 0
+  },
+  {
+   "id": "agricole",
+   "source": "OSM_Extra_4Wilayas/zones_agricoles_oliveraies_4wilayas.geojson",
+   "theme": "prevention",
+   "actor": "Agriculture",
+   "color": "#a3e635",
+   "roles": [
+    "forets"
+   ],
+   "title_fr": "Terres agricoles et oliveraies",
+   "title_ar": "الأراضي الفلاحية وبساتين الزيتون",
+   "count": 10135,
+   "geometry": [
+    "MultiPolygon",
+    "Polygon"
+   ],
+   "dropped": 1
+  },
+  {
+   "id": "water_points",
+   "source": "OSM_Positions_4Wilayas/points_eau_4wilayas.geojson",
+   "theme": "eau",
+   "actor": "Ressources hydriques",
+   "color": "#0284c7",
+   "roles": [
+    "protection_civile",
+    "forets"
+   ],
+   "title_fr": "Points d'eau, puits, réservoirs",
+   "title_ar": "نقاط الماء والآبار والخزانات",
+   "count": 1274,
+   "geometry": [
+    "Point"
+   ],
+   "dropped": 229,
+   "config_id": "water_points"
+  },
+  {
+   "id": "barrages",
+   "source": "OSM_Kabylie_4Wilayas/barrages_4wilayas.geojson",
+   "theme": "eau",
+   "actor": "Ressources hydriques",
+   "color": "#0369a1",
+   "roles": [
+    "protection_civile"
+   ],
+   "title_fr": "Barrages (retenues)",
+   "title_ar": "السدود",
+   "count": 256,
+   "geometry": [
+    "Polygon"
+   ],
+   "dropped": 0,
+   "config_id": "barrages"
+  },
+  {
+   "id": "plans_eau",
+   "source": "OSM_Kabylie_4Wilayas/plans_eau_4wilayas.geojson",
+   "theme": "eau",
+   "actor": "Ressources hydriques",
+   "color": "#38bdf8",
+   "roles": [
+    "protection_civile"
+   ],
+   "title_fr": "Lacs et plans d'eau",
+   "title_ar": "البحيرات والمسطحات المائية",
+   "count": 533,
+   "geometry": [
+    "Polygon"
+   ],
+   "dropped": 0
+  },
+  {
+   "id": "power_lines",
+   "source": "OSM_Extra_4Wilayas/lignes_electriques_ht_4wilayas.geojson",
+   "theme": "eau",
+   "actor": "Risque électrique",
+   "color": "#4b5563",
+   "roles": [
+    "forets",
+    "protection_civile"
+   ],
+   "title_fr": "Lignes haute tension",
+   "title_ar": "خطوط الضغط العالي",
+   "count": 633,
+   "geometry": [
+    "LineString"
+   ],
+   "dropped": 0,
+   "config_id": "power_lines"
+  },
+  {
+   "id": "pylones",
+   "source": "OSM_Extra_4Wilayas/pylones_postes_electriques_4wilayas.geojson",
+   "theme": "eau",
+   "actor": "Risque électrique",
+   "color": "#6b7280",
+   "roles": [
+    "forets"
+   ],
+   "title_fr": "Pylônes et postes électriques",
+   "title_ar": "أعمدة ومحطات الكهرباء",
+   "count": 11899,
+   "geometry": [
+    "Point"
+   ],
+   "dropped": 0
+  },
+  {
+   "id": "meteo",
+   "source": "OSM_Extra_4Wilayas/meteo_dem_risk_4wilayas.geojson",
+   "theme": "climat",
+   "actor": "Climat",
+   "color": "#06b6d4",
+   "roles": [
+    "protection_civile",
+    "forets",
+    "gendarmerie",
+    "croissant_rouge"
+   ],
+   "title_fr": "Météo, sol et relief (grille 144 pts)",
+   "title_ar": "الطقس والتربة والتضاريس",
+   "count": 144,
+   "geometry": [
+    "Point"
+   ],
+   "dropped": 0
+  },
+  {
+   "id": "precip",
+   "source": "OSM_Extra_4Wilayas/precipitations_avant_apres_2025_4wilayas.geojson",
+   "theme": "climat",
+   "actor": "Climat",
+   "color": "#3b82f6",
+   "roles": [
+    "forets",
+    "protection_civile"
+   ],
+   "title_fr": "Pluies 2025 avant / été / après",
+   "title_ar": "أمطار 2025 قبل/أثناء/بعد",
+   "count": 144,
+   "geometry": [
+    "Point"
+   ],
+   "dropped": 0
+  },
+  {
+   "id": "lora_zones",
+   "source": "OSM_Extra_4Wilayas/zones_blanches_lora_4wilayas.geojson",
+   "theme": "climat",
+   "actor": "Télécom",
+   "color": "#9333ea",
+   "roles": [
+    "protection_civile",
+    "forets",
+    "gendarmerie",
+    "croissant_rouge"
+   ],
+   "title_fr": "Zones blanches GSM → relais LoRa",
+   "title_ar": "المناطق البيضاء GSM ← LoRa",
+   "count": 144,
+   "geometry": [
+    "Point"
+   ],
+   "dropped": 0,
+   "config_id": "lora_zones"
+  },
+  {
+   "id": "watchtowers",
+   "source": "OSM_Positions_4Wilayas/abraj_mora9aba_4wilayas.geojson",
+   "theme": "climat",
+   "actor": "Réseau LoRa",
+   "color": "#7c3aed",
+   "roles": [
+    "protection_civile",
+    "forets"
+   ],
+   "title_fr": "Tours et relais (OSM)",
+   "title_ar": "الأبراج والمرحّلات",
+   "count": 192,
+   "geometry": [
+    "Point"
+   ],
+   "dropped": 13,
+   "config_id": "watchtowers"
+  },
+  {
+   "id": "localites",
+   "source": "OSM_Extra_4Wilayas/limites_places_4wilayas.geojson",
+   "theme": "climat",
+   "actor": "Limites",
+   "color": "#94a3b8",
+   "roles": [
+    "croissant_rouge"
+   ],
+   "title_fr": "Limites de localités",
+   "title_ar": "حدود التجمعات",
+   "count": 48,
+   "geometry": [
+    "Polygon"
+   ],
+   "dropped": 0
+  }
+ ],
+ "note_fr": "Données OpenStreetMap (ODbL) et météo / relief extraits par l'équipe HELP US le 11/12/2026. Catégories nettoyées à l'import : la couche « idarat_ghabat » contenait surtout des brigades de gendarmerie, la couche « points d'eau » des bureaux de poste, distributeurs, etc. La pente (slope_deg) était vide dans l'archive : elle est recalculée par le serveur à partir des altitudes de la grille (pente régionale, résolution ~10 km)."
+}
