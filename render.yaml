@@ -1,0 +1,62 @@
+# Help Us — déploiement gratuit sur Render.com (Blueprint).
+# Render > New > Blueprint > choisir le dépôt GitHub : ce fichier crée le service web.
+# Les secrets (comptes des agences, Telegram, FIRMS...) se saisissent dans le tableau de bord Render,
+# jamais dans le dépôt. Plan gratuit : le disque est éphémère (la base SQLite repart à zéro à chaque
+# redémarrage ou mise en veille) et le service s'endort après 15 min sans visite (réveil ~1 min).
+#
+# FONCTIONNEMENT 24/7 (v5) : passer le service en plan payant "starter" (toujours allumé, à partir
+# de 7 $/mois selon render.com, décembre 2026) et décommenter le bloc "disk" ci-dessous : la base
+# SQLite, les photos et les missions drones survivent alors aux redémarrages (DATA_DIR=/var/data).
+# Le moniteur FIRMS, la fusion des capteurs, le suivi des drones (1 Hz) et Telegram tournent alors
+# en continu sans action humaine. Sur le plan gratuit, garder l'URL ouverte pendant la démo.
+services:
+  - type: web
+    name: help-us
+    runtime: python
+    plan: free
+    buildCommand: pip install -r server/requirements.txt
+    startCommand: cd server && uvicorn main:app --host 0.0.0.0 --port $PORT
+    healthCheckPath: /api/health
+    autoDeploy: true
+    # --- 24/7 : plan payant + disque persistant (décommenter les 5 lignes) ---
+    # plan: starter
+    # disk:
+    #   name: helpus-data
+    #   mountPath: /var/data
+    #   sizeGB: 1
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.7
+      - key: SECRET_KEY
+        generateValue: true
+      - key: AUTH_PROTECTION_CIVILE
+        sync: false
+      - key: AUTH_FORETS
+        sync: false
+      - key: AUTH_GENDARMERIE
+        sync: false
+      - key: AUTH_CROISSANT_ROUGE
+        sync: false
+      - key: PUBLIC_URL
+        sync: false
+      - key: FIRMS_MAP_KEY
+        sync: false
+      - key: TELEGRAM_BOT_TOKEN
+        sync: false
+      - key: TELEGRAM_CHAT_ID
+        sync: false
+      - key: GROQ_API_KEY
+        sync: false
+      - key: GEMINI_API_KEY
+        sync: false
+      - key: ASSISTANT_PROVIDER
+        value: auto
+      - key: LORA_FREQ_MHZ
+        value: "433"
+      # 24/7 avec disque : décommenter
+      # - key: DATA_DIR
+      #   value: /var/data
+      - key: AUTO_SUPPRESSION
+        value: "1"
+      - key: DRONE_DEMO_SPEEDUP
+        value: "10"
