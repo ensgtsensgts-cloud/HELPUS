@@ -39,3 +39,10 @@ window.FW_CONFIG = {
   watchFrames: 3,
   watchIntervalMs: 2500
 };
+window.HELPUS_API_BASE = "https://helpus-8xxd.onrender.com";
+window.API_BASE = "https://helpus-8xxd.onrender.com";
+window.API_URL = "https://helpus-8xxd.onrender.com";
+window.CONFIG = Object.assign(window.CONFIG || {}, {
+  API_BASE: "https://helpus-8xxd.onrender.com",
+  apiBase: "https://helpus-8xxd.onrender.com"
+});
