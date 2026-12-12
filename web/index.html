@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="theme-color" content="#1d3557">
+<meta name="description" content="Help Us — détection précoce et alerte rapide des feux de forêt ">
+<meta name="mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<meta name="apple-mobile-web-app-status-bar-style" content="black-translucent">
+<meta name="apple-mobile-web-app-title" content="Help Us">
+<title>Help Us</title>
+<link rel="manifest" href="manifest.webmanifest">
+<link rel="icon" href="img/favicon-64.png" type="image/png">
+<link rel="apple-touch-icon" href="img/apple-touch-icon.png">
+<link rel="stylesheet" href="vendor/leaflet/leaflet.css">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- écran de démarrage -->
+<div id="splash" class="splash"><img src="img/logo.png" alt="HELP US"><b>Help Us</b></div>
+
+<header class="top">
+  <div class="brand"><img src="img/logo.png" alt="HELP US"><div><b data-t="app"></b><small data-t="tagline"></small></div></div>
+  <span id="offline" class="pill hidden" data-t="offline"></span>
+  <button id="installBtn" class="hbtn hidden" data-t="install"></button>
+  <button id="langBtn" class="hbtn lang" aria-label="Langue / اللغة"></button>
+</header>
+
+<main>
+  <!-- CARTE -->
+  <section id="v-map" class="view active">
+    <div id="riskBanner" class="risk" role="status">
+      <b data-t="risk_today"></b> <span id="riskLevel">…</span>
+      <small id="riskDetail"></small>
+      <small id="mlLine" class="ml hidden"></small>
+    </div>
+    <div id="map" aria-label="map"></div>
+    <button id="mapCompass" class="map-compass" type="button" aria-label="compass">
+      <svg viewBox="0 0 64 64" width="56" height="56"><circle cx="32" cy="32" r="30" fill="#ffffffee" stroke="#1d3557" stroke-width="2"/>
+        <g id="mapCompassNeedle"><path d="M32 6 L38 32 L32 28 L26 32 Z" fill="#d62828"/><path d="M32 58 L38 32 L32 36 L26 32 Z" fill="#94a3b8"/></g>
+        <text x="32" y="15" font-size="9" text-anchor="middle" font-weight="700" fill="#1d3557" id="mapCompassN">N</text></svg>
+      <small id="mapCompassDeg">--°</small>
+    </button>
+    <button id="zoneBtn" class="map-zone" type="button" data-t="zone_btn"></button>
+    <div id="riskLegend" class="risk-legend hidden"></div>
+    <button class="fab" data-go="v-report" data-t="big_report"></button>
+  </section>
+
+  <!-- SIGNALER -->
+  <section id="v-report" class="view">
+    <div id="reportOffbox" class="offbox" data-offbox></div>
+    <div class="card">
+      <h2 data-t="step_photo"></h2>
+      <label class="btn big"><span data-t="take_photo"></span>
+        <input id="photo" type="file" accept="image/*" capture="environment" hidden></label>
+      <img id="preview" class="preview hidden" alt="">
+      <p id="aiOut" class="ai hidden"></p>
+    </div>
+    <div class="card">
+      <h2 data-t="step_kind"></h2>
+      <div class="chips" id="kinds"></div>
+      <p id="suspectNote" class="aware hidden"></p>
+      <textarea id="desc" rows="2" maxlength="500"></textarea>
+    </div>
+    <div class="card" id="compassCard">
+      <h2 data-t="compass_title"></h2>
+      <div class="chips cmp-modes" id="cmpModes" role="radiogroup"></div>
+      <p class="cmp-desc" id="cmpHelp"></p>
+      <div class="compass-hud">
+        <svg viewBox="0 0 200 200" class="dial" aria-hidden="true">
+          <g id="dialRose"></g>
+          <g id="dialNeedle"><line x1="100" y1="100" x2="100" y2="34" stroke-width="7" stroke-linecap="round"/><circle cx="100" cy="100" r="22" fill="#fff" stroke-width="4"/></g>
+          <text id="dialIcon" x="100" y="110" font-size="24" text-anchor="middle"></text>
+          <path d="M100 6 L108 26 L92 26 Z" fill="#d62828"/>
+        </svg>
+        <div class="compass-read"><em id="hdgMode"></em><b id="hdgDeg">--°</b><span id="hdgDir">—</span><small id="hdgSrc"></small></div>
+      </div>
+      <div class="compass-ctl">
+        <button id="compassBtn" class="btn" type="button" data-t="compass_start"></button>
+        <label class="far" id="farWrap"><input type="checkbox" id="farChk"> <span data-t="compass_far"></span></label>
+        <button id="windMeteoBtn" class="btn hidden" type="button" data-t="cmp_wind_meteo"></button>
+      </div>
+      <p class="cmp-saved" id="cmpSaved"></p>
+      <label class="slider"><span data-t="compass_manual"></span>
+        <input type="range" id="azSlider" min="0" max="359" step="1" value="0"></label>
+    </div>
+    <div class="card">
+      <h2 data-t="step_gps"></h2>
+      <div class="me-box" id="meBox">
+        <div class="me-head"><b data-t="me_title"></b><span class="me-src" id="meSrc"></span></div>
+        <p id="gpsOut" class="me-coords"></p>
+        <small class="me-used" data-t="me_used"></small>
+      </div>
+      <div class="fire-where" role="radiogroup">
+        <span data-t="fire_where"></span>
+        <div class="seg">
+          <button type="button" id="fireHere" class="on" data-t="fire_here"></button>
+          <button type="button" id="fireFar" data-t="fire_far"></button>
+        </div>
+        <small id="fireFarNote" class="muted hidden"></small>
+      </div>
+      <div id="miniMap"></div>
+      <p class="muted" data-t="map_hint"></p>
+      <p class="pos-howto" data-t="me_howto"></p>
+      <div class="pos-tools">
+        <button id="gpsRetake" class="btn" type="button" data-t="pos_retake"></button>
+        <button id="posPick" class="btn" type="button" data-t="pos_pick"></button>
+        <div class="pos-in" dir="ltr">
+          <label><small data-t="pos_lat"></small><input id="latIn" inputmode="decimal" autocomplete="off" placeholder="34.85000"></label>
+          <label><small data-t="pos_lon"></small><input id="lonIn" inputmode="decimal" autocomplete="off" placeholder="-1.35000"></label>
+          <button id="posApply" class="btn" type="button" data-t="pos_apply"></button>
+        </div>
+      </div>
+    </div>
+    <button id="sendBtn" class="btn big danger" data-t="send"></button>
+    <div id="result" class="card hidden"></div>
+    <div class="card">
+      <button id="watchBtn" class="btn" data-t="watch"></button>
+      <p class="muted" data-t="watch_help"></p>
+      <div id="watchBox" class="hidden"><div class="cam-wrap"><video id="cam" playsinline muted></video><div class="cam-hud" id="camHud">N --°</div></div><p id="watchOut" class="ai"></p></div>
+    </div>
+  </section>
+
+  <!-- RADAR HORS RÉSEAU (Store-Carry-Forward) -->
+  <section id="v-radar" class="view">
+    <div class="netbar" id="netbar"></div>
+    <div class="radar-wrap">
+      <div class="radar" id="radar">
+        <div class="ring r1"></div><div class="ring r2"></div><div class="ring r3"></div>
+        <div class="sweep"></div>
+        <div class="me">📱</div>
+        <div id="blips"></div>
+      </div>
+      <p id="radarText" class="radar-text"></p>
+    </div>
+    <div class="card" id="towerCard"></div>
+    <div class="card">
+      <h2 data-t="mesh_outbox"></h2>
+      <div id="outbox"></div>
+    </div>
+    <div class="card mesh-actions">
+      <button id="qrShowBtn" class="btn" data-t="mesh_qr_show"></button>
+      <button id="qrScanBtn" class="btn" data-t="mesh_qr_scan"></button>
+      <button id="btBtn" class="btn" data-t="mesh_bt"></button>
+      <button id="meshSimBtn" class="btn big danger" data-t="mesh_sim"></button>
+      <p class="muted" data-t="mesh_note"></p>
+    </div>
+    <div class="card hidden" id="qrBox">
+      <h2 data-t="mesh_qr_title"></h2>
+      <div id="qrImg" class="qr"></div>
+      <p class="muted" data-t="mesh_qr_help"></p>
+    </div>
+    <div class="card hidden" id="scanBox">
+      <h2 data-t="mesh_scan_title"></h2>
+      <video id="scanCam" playsinline muted></video>
+      <textarea id="scanPaste" rows="3" dir="ltr"></textarea>
+      <div class="row2"><button id="scanPasteBtn" class="btn" data-t="mesh_paste_ok"></button><button id="scanStop" class="btn" data-t="close"></button></div>
+    </div>
+    <div class="card hidden" id="simStage">
+      <div class="sim-chain">
+        <div class="node" id="nA">📱<small>A</small></div><div class="link" id="l1"></div>
+        <div class="node" id="nB">📱<small>B</small></div><div class="link" id="l2"></div>
+        <div class="node" id="nT">🗼<small>LoRa</small></div><div class="link" id="l3"></div>
+        <div class="node" id="nC">🏢<small>PC</small></div>
+      </div>
+      <p id="simLog" class="sim-log"></p>
+    </div>
+  </section>
+
+  <!-- URGENCE -->
+  <section id="v-sos" class="view">
+    <div class="offbox" data-offbox></div>
+    <h2 data-t="sos_title"></h2>
+    <div id="sosList" class="sos"></div>
+  </section>
+
+  <!-- CONSEILS -->
+  <section id="v-tips" class="view">
+    <h2 data-t="tips_title"></h2>
+    <div id="tipsList"></div>
+  </section>
+</main>
+
+<nav class="tabs" role="tablist">
+  <span class="tab-ind" id="tabInd" aria-hidden="true"></span>
+  <button data-go="v-map" class="on" role="tab"><span>🗺️</span><small data-t="tab_map"></small></button>
+  <button data-go="v-radar" role="tab"><span>📡</span><small data-t="tab_radar"></small></button>
+  <button data-go="v-report" class="report" role="tab"><span>🔥</span><small data-t="tab_report"></small></button>
+  <button data-go="v-sos" role="tab"><span>🆘</span><small data-t="tab_sos"></small></button>
+  <button data-go="v-tips" role="tab"><span>🛡️</span><small data-t="tab_tips"></small></button>
+</nav>
+
+<!-- feuille affichée automatiquement quand internet se coupe -->
+<div id="offSheet" class="sheet hidden" role="dialog" aria-modal="true" aria-labelledby="offSheetTitle">
+  <div class="sheet-body">
+    <h2 id="offSheetTitle" data-t="off_sheet_title"></h2>
+    <p data-t="off_sheet_text"></p>
+    <div class="offbox" data-offbox></div>
+    <button id="offSheetRadar" class="btn big" data-t="off_radar"></button>
+    <button id="offSheetClose" class="btn" data-t="close"></button>
+  </div>
+</div>
+
+<div id="toast" class="toast" role="alert"></div>
+
+<script src="vendor/leaflet/leaflet.js"></script>
+<script src="offline_base.js"></script>
+<script src="vendor/qrcode/qrcode.js"></script>
+<script src="config.js"></script>
+<script src="i18n.js"></script>
+<script src="app.js"></script>
+<script src="ibo_kb.js"></script>
+<script src="chatbot.js"></script>
+</body>
+</html>
