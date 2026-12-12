@@ -1,0 +1,1226 @@
+{
+ "type": "FeatureCollection",
+ "properties": {
+  "title": "Help Us — couches locales wilaya de Tlemcen",
+  "note": "DONNÉES DE DÉMONSTRATION : positions approximatives (polygones et routes simplifiés, tracés schématiques). À remplacer par les données officielles (Conservation des Forêts, Protection Civile, ANBT) ou un extrait OSM (voir README).",
+  "demo": true
+ },
+ "features": [
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "forest",
+    "name_fr": "Forêt de Hafir",
+    "name_ar": "غابة حفير"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -1.37048,
+       34.81022
+      ],
+      [
+       -1.37704,
+       34.82326
+      ],
+      [
+       -1.40176,
+       34.82633
+      ],
+      [
+       -1.4276,
+       34.82185
+      ],
+      [
+       -1.45133,
+       34.81708
+      ],
+      [
+       -1.47751,
+       34.80847
+      ],
+      [
+       -1.49212,
+       34.79362
+      ],
+      [
+       -1.48544,
+       34.78082
+      ],
+      [
+       -1.47164,
+       34.77278
+      ],
+      [
+       -1.45726,
+       34.76477
+      ],
+      [
+       -1.43301,
+       34.7614
+      ],
+      [
+       -1.40558,
+       34.76972
+      ],
+      [
+       -1.38966,
+       34.78357
+      ],
+      [
+       -1.37957,
+       34.79612
+      ],
+      [
+       -1.37048,
+       34.81022
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "forest",
+    "name_fr": "Forêt de Zarifet",
+    "name_ar": "غابة زريفت"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -1.32445,
+       34.86105
+      ],
+      [
+       -1.3318,
+       34.8687
+      ],
+      [
+       -1.34814,
+       34.86797
+      ],
+      [
+       -1.36333,
+       34.86299
+      ],
+      [
+       -1.37787,
+       34.85801
+      ],
+      [
+       -1.39291,
+       34.8496
+      ],
+      [
+       -1.39847,
+       34.83836
+      ],
+      [
+       -1.39169,
+       34.8307
+      ],
+      [
+       -1.38236,
+       34.8262
+      ],
+      [
+       -1.37201,
+       34.82174
+      ],
+      [
+       -1.35578,
+       34.82219
+      ],
+      [
+       -1.34039,
+       34.83072
+      ],
+      [
+       -1.33294,
+       34.84122
+      ],
+      [
+       -1.32787,
+       34.85055
+      ],
+      [
+       -1.32445,
+       34.86105
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "forest",
+    "name_fr": "Forêt de Mefrouche (Parc national de Tlemcen)",
+    "name_ar": "غابة مفروش (الحظيرة الوطنية لتلمسان)"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -1.25204,
+       34.86552
+      ],
+      [
+       -1.25463,
+       34.87405
+      ],
+      [
+       -1.26784,
+       34.87773
+      ],
+      [
+       -1.28239,
+       34.87651
+      ],
+      [
+       -1.29552,
+       34.87484
+      ],
+      [
+       -1.31017,
+       34.87126
+      ],
+      [
+       -1.31927,
+       34.86315
+      ],
+      [
+       -1.31642,
+       34.85474
+      ],
+      [
+       -1.30886,
+       34.84896
+      ],
+      [
+       -1.30118,
+       34.84329
+      ],
+      [
+       -1.28823,
+       34.83954
+      ],
+      [
+       -1.27272,
+       34.84268
+      ],
+      [
+       -1.26323,
+       34.85026
+      ],
+      [
+       -1.25749,
+       34.85747
+      ],
+      [
+       -1.25204,
+       34.86552
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "forest",
+    "name_fr": "Forêt d'Aïn Fezza",
+    "name_ar": "غابة عين فزة"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -1.19413,
+       34.88256
+      ],
+      [
+       -1.1952,
+       34.89041
+      ],
+      [
+       -1.2068,
+       34.89482
+      ],
+      [
+       -1.22062,
+       34.89471
+      ],
+      [
+       -1.23296,
+       34.89392
+      ],
+      [
+       -1.24685,
+       34.89178
+      ],
+      [
+       -1.25656,
+       34.88529
+      ],
+      [
+       -1.25514,
+       34.8775
+      ],
+      [
+       -1.24846,
+       34.8718
+      ],
+      [
+       -1.24177,
+       34.86634
+      ],
+      [
+       -1.23036,
+       34.862
+      ],
+      [
+       -1.21555,
+       34.86346
+      ],
+      [
+       -1.20573,
+       34.86961
+      ],
+      [
+       -1.19988,
+       34.87579
+      ],
+      [
+       -1.19413,
+       34.88256
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "forest",
+    "name_fr": "Forêt de Beni Snous",
+    "name_ar": "غابة بني سنوس"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -1.52281,
+       34.69171
+      ],
+      [
+       -1.53727,
+       34.69798
+      ],
+      [
+       -1.55715,
+       34.69162
+      ],
+      [
+       -1.57347,
+       34.68196
+      ],
+      [
+       -1.59018,
+       34.67179
+      ],
+      [
+       -1.60425,
+       34.65619
+      ],
+      [
+       -1.60361,
+       34.64077
+      ],
+      [
+       -1.59129,
+       34.63332
+      ],
+      [
+       -1.57857,
+       34.62897
+      ],
+      [
+       -1.5631,
+       34.62566
+      ],
+      [
+       -1.54288,
+       34.63211
+      ],
+      [
+       -1.52911,
+       34.64793
+      ],
+      [
+       -1.5248,
+       34.66303
+      ],
+      [
+       -1.52151,
+       34.67697
+      ],
+      [
+       -1.52281,
+       34.69171
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "forest",
+    "name_fr": "Forêt de Sebdou (Djebel Ouargla)",
+    "name_ar": "غابة سبدو"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -1.2979,
+       34.63475
+      ],
+      [
+       -1.30464,
+       34.6443
+      ],
+      [
+       -1.32314,
+       34.64521
+      ],
+      [
+       -1.34125,
+       34.64073
+      ],
+      [
+       -1.3582,
+       34.63618
+      ],
+      [
+       -1.37639,
+       34.62817
+      ],
+      [
+       -1.38482,
+       34.61599
+      ],
+      [
+       -1.37834,
+       34.60657
+      ],
+      [
+       -1.36789,
+       34.60084
+      ],
+      [
+       -1.35667,
+       34.59508
+      ],
+      [
+       -1.33843,
+       34.59385
+      ],
+      [
+       -1.31958,
+       34.60185
+      ],
+      [
+       -1.30962,
+       34.61318
+      ],
+      [
+       -1.30313,
+       34.6233
+      ],
+      [
+       -1.2979,
+       34.63475
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "forest",
+    "name_fr": "Forêt du Djebel Fellaoucene",
+    "name_ar": "غابة جبل فلاوسن"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -1.56616,
+       35.05908
+      ],
+      [
+       -1.57573,
+       35.0669
+      ],
+      [
+       -1.59249,
+       35.06527
+      ],
+      [
+       -1.60708,
+       35.05952
+      ],
+      [
+       -1.62137,
+       35.05372
+      ],
+      [
+       -1.63518,
+       35.0438
+      ],
+      [
+       -1.63815,
+       35.03134
+      ],
+      [
+       -1.62955,
+       35.02334
+      ],
+      [
+       -1.6194,
+       35.0185
+      ],
+      [
+       -1.60779,
+       35.0138
+      ],
+      [
+       -1.59099,
+       35.01518
+      ],
+      [
+       -1.57707,
+       35.02528
+      ],
+      [
+       -1.57145,
+       35.03691
+      ],
+      [
+       -1.5676,
+       35.04735
+      ],
+      [
+       -1.56616,
+       35.05908
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "forest",
+    "name_fr": "Forêt de Tlemcen-Ouest (Ahfir)",
+    "name_ar": "غابة أحفير"
+   },
+   "geometry": {
+    "type": "Polygon",
+    "coordinates": [
+     [
+      [
+       -1.48769,
+       34.78325
+      ],
+      [
+       -1.49804,
+       34.78628
+      ],
+      [
+       -1.51064,
+       34.78089
+      ],
+      [
+       -1.52074,
+       34.77386
+      ],
+      [
+       -1.53124,
+       34.76623
+      ],
+      [
+       -1.53916,
+       34.75502
+      ],
+      [
+       -1.53714,
+       34.74499
+      ],
+      [
+       -1.52847,
+       34.74074
+      ],
+      [
+       -1.51991,
+       34.73822
+      ],
+      [
+       -1.50928,
+       34.7368
+      ],
+      [
+       -1.49641,
+       34.74247
+      ],
+      [
+       -1.48877,
+       34.75377
+      ],
+      [
+       -1.48695,
+       34.76394
+      ],
+      [
+       -1.48553,
+       34.77353
+      ],
+      [
+       -1.48769,
+       34.78325
+      ]
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "fire_station",
+    "name_fr": "Unité principale Protection Civile Tlemcen",
+    "name_ar": "الوحدة الرئيسية للحماية المدنية تلمسان"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.3167,
+     34.8828
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "fire_station",
+    "name_fr": "Unité Protection Civile Mansourah",
+    "name_ar": "وحدة الحماية المدنية المنصورة"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.34,
+     34.872
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "fire_station",
+    "name_fr": "Unité Protection Civile Remchi",
+    "name_ar": "وحدة الحماية المدنية الرمشي"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.432,
+     35.061
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "fire_station",
+    "name_fr": "Unité Protection Civile Maghnia",
+    "name_ar": "وحدة الحماية المدنية مغنية"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.73,
+     34.846
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "fire_station",
+    "name_fr": "Unité Protection Civile Sebdou",
+    "name_ar": "وحدة الحماية المدنية سبدو"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.332,
+     34.637
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "fire_station",
+    "name_fr": "Unité Protection Civile Ghazaouet",
+    "name_ar": "وحدة الحماية المدنية الغزوات"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.86,
+     35.1
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "fire_station",
+    "name_fr": "Unité Protection Civile Nedroma",
+    "name_ar": "وحدة الحماية المدنية ندرومة"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.748,
+     35.013
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "fire_station",
+    "name_fr": "Unité Protection Civile Ouled Mimoun",
+    "name_ar": "وحدة الحماية المدنية أولاد ميمون"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.033,
+     34.903
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "fire_station",
+    "name_fr": "Unité Protection Civile Hennaya",
+    "name_ar": "وحدة الحماية المدنية الحناية"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.368,
+     34.951
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "water",
+    "name_fr": "Barrage de Meffrouch",
+    "name_ar": "سد مفروش"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.293,
+     34.854
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "water",
+    "name_fr": "Barrage de Béni Bahdel",
+    "name_ar": "سد بني بهدل"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.5,
+     34.71
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "water",
+    "name_fr": "Barrage de Sidi Abdelli",
+    "name_ar": "سد سيدي عبدلي"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.13,
+     35.07
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "water",
+    "name_fr": "Barrage de Hammam Boughrara",
+    "name_ar": "سد حمام بوغرارة"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.65,
+     34.88
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "water",
+    "name_fr": "Barrage de Sekkak",
+    "name_ar": "سد سكاك"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.27,
+     35.03
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "water",
+    "name_fr": "Retenue collinaire de Terny",
+    "name_ar": "حاجز مائي تيرني"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.36,
+     34.8
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "water",
+    "name_fr": "Point d'eau forestier Hafir",
+    "name_ar": "نقطة ماء غابية حفير"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.44,
+     34.801
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "water",
+    "name_fr": "Point d'eau forestier Zarifet",
+    "name_ar": "نقطة ماء غابية زريفت"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.348,
+     34.848
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "place",
+    "place": "town",
+    "name_fr": "Tlemcen",
+    "name_ar": "تلمسان"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.3167,
+     34.8828
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "place",
+    "place": "town",
+    "name_fr": "Mansourah",
+    "name_ar": "المنصورة"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.34,
+     34.872
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "place",
+    "place": "village",
+    "name_fr": "Terny Beni Hdiel",
+    "name_ar": "تيرني بني هديل"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.364,
+     34.797
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "place",
+    "place": "village",
+    "name_fr": "Aïn Fezza",
+    "name_ar": "عين فزة"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.236,
+     34.879
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "place",
+    "place": "village",
+    "name_fr": "Beni Mester",
+    "name_ar": "بني مستار"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.42,
+     34.87
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "place",
+    "place": "town",
+    "name_fr": "Sebdou",
+    "name_ar": "سبدو"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.332,
+     34.637
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "place",
+    "place": "town",
+    "name_fr": "Hennaya",
+    "name_ar": "الحناية"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.368,
+     34.951
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "place",
+    "place": "town",
+    "name_fr": "Ouled Mimoun",
+    "name_ar": "أولاد ميمون"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.033,
+     34.903
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "place",
+    "place": "village",
+    "name_fr": "Beni Snous",
+    "name_ar": "بني سنوس"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.562,
+     34.643
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "place",
+    "place": "town",
+    "name_fr": "Chetouane",
+    "name_ar": "شتوان"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.295,
+     34.923
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "place",
+    "place": "village",
+    "name_fr": "Ain Ghoraba",
+    "name_ar": "عين غرابة"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.388,
+     34.719
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "place",
+    "place": "village",
+    "name_fr": "Sabra",
+    "name_ar": "صبرة"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.528,
+     34.827
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "place",
+    "place": "village",
+    "name_fr": "Bouhlou",
+    "name_ar": "بوحلو"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.61,
+     34.83
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "place",
+    "place": "village",
+    "name_fr": "Fellaoucene",
+    "name_ar": "فلاوسن"
+   },
+   "geometry": {
+    "type": "Point",
+    "coordinates": [
+     -1.576,
+     35.031
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "road",
+    "name_fr": "Axe Tlemcen – Terny – Sebdou (tracé schématique)",
+    "name_ar": "محور تلمسان – تيرني – سبدو (مسار تقريبي)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -1.3167,
+      34.8828
+     ],
+     [
+      -1.364,
+      34.797
+     ],
+     [
+      -1.388,
+      34.719
+     ],
+     [
+      -1.332,
+      34.637
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "road",
+    "name_fr": "Axe Tlemcen – Sabra – Maghnia (tracé schématique)",
+    "name_ar": "محور تلمسان – صبرة – مغنية (مسار تقريبي)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -1.3167,
+      34.8828
+     ],
+     [
+      -1.42,
+      34.87
+     ],
+     [
+      -1.528,
+      34.827
+     ],
+     [
+      -1.61,
+      34.83
+     ],
+     [
+      -1.73,
+      34.846
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "road",
+    "name_fr": "Axe Tlemcen – Hennaya – Remchi (tracé schématique)",
+    "name_ar": "محور تلمسان – الحناية – الرمشي (مسار تقريبي)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -1.3167,
+      34.8828
+     ],
+     [
+      -1.368,
+      34.951
+     ],
+     [
+      -1.432,
+      35.061
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "road",
+    "name_fr": "Axe Tlemcen – Aïn Fezza – Ouled Mimoun (tracé schématique)",
+    "name_ar": "محور تلمسان – عين فزة – أولاد ميمون (مسار تقريبي)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -1.3167,
+      34.8828
+     ],
+     [
+      -1.236,
+      34.879
+     ],
+     [
+      -1.033,
+      34.903
+     ]
+    ]
+   }
+  },
+  {
+   "type": "Feature",
+   "properties": {
+    "kind": "road",
+    "name_fr": "Axe Sebdou – Beni Snous (tracé schématique)",
+    "name_ar": "محور سبدو – بني سنوس (مسار تقريبي)"
+   },
+   "geometry": {
+    "type": "LineString",
+    "coordinates": [
+     [
+      -1.332,
+      34.637
+     ],
+     [
+      -1.45,
+      34.64
+     ],
+     [
+      -1.562,
+      34.643
+     ]
+    ]
+   }
+  }
+ ]
+}
