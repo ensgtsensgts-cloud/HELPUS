@@ -1,0 +1,16 @@
+# Help Us — serveur (Python 3.10+)
+fastapi>=0.115
+uvicorn[standard]>=0.30
+httpx>=0.27
+python-multipart>=0.0.9
+python-dotenv>=1.0
+# analyse d'image côté serveur (méthode de repli, toujours active)
+pillow>=10.0
+numpy>=1.26
+# modèle HELP US (/api/predict-risk)
+scikit-learn>=1.4
+pandas>=2.0
+joblib>=1.3
+# assistant Ibo avec Claude (optionnel ; Groq et Gemini passent par httpx, sans paquet en plus)
+anthropic>=1.0
+# YOLOv8 : voir requirements-vision.txt (optionnel, lourd)

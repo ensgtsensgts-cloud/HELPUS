@@ -1,0 +1,4 @@
+# Optionnel : YOLOv8 pour l'analyse des photos côté serveur.
+# Installer APRÈS requirements.txt :   pip install -r requirements-vision.txt
+# (télécharge PyTorch, ~800 Mo en CPU). Sans ce paquet, le serveur utilise la méthode de repli.
+ultralytics>=8.3
