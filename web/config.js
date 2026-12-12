@@ -34,10 +34,9 @@ window.FW_CONFIG = {
   // ex. "https://teachablemachine.withgoogle.com/models/XXXXXXX/"  ou  "model/" (copie locale)
   modelUrl: "",
 
-  window.HELPUS_API_BASE = "https://helpus-8xxd.onrender.com";
-
   // Mode tour de guet : seuil et nombre d'images consécutives avant alerte
   watchThreshold: 0.85,
   watchFrames: 3,
   watchIntervalMs: 2500
 };
+window.HELPUS_API_BASE = "https://helpus-8xxd.onrender.com";
