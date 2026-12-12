@@ -39,4 +39,4 @@ window.FW_CONFIG = {
   watchFrames: 3,
   watchIntervalMs: 2500
 };
-window.HELPUS_API_BASE = "https://helpus-8xxd.onrender.com";
+
